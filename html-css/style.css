@@ -67,6 +67,7 @@ body{
     min-height: 451px;
     background-image:
         linear-gradient(
+            to right,
             #44DD8A80,
             #15B7E280
         ),
@@ -100,61 +101,303 @@ body{
     border: none;
 }
 
-/*section formation*/
+/* ============================= */
+/* SECTION FORMATIONS            */
+/* ============================= */
 
-.formation{
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 30px 100px;
-
-}
-
-.formation-card{
-    width: 305px;
-    height: 362px;
-}
-
-.formation-cards{
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.formation h2{
+.formations {
+    padding: 45px 5.3%;
     font-family: montserrat;
-    font-weight: 800;
+    background-color: #ffffff;
+    height: 632px;
+}
+
+/* TITRE */
+
+.formations h2 {
     font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 55px;
+    font-family: montserrat;
     color: #152237;
-    margin-bottom: 34px;
 }
 
-.formation-card h3{
-    font-family: montserrat;
-    font-weight: 700;
-    font-size: 24px;
-    margin-top: 24px;
-    margin-bottom: 10px;
+/* CONTENEUR DES CARTES */
+
+.formations-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6%;
 }
 
-.formation-card p{
-    font-family: montserrat;
-    font-weight: 400;
-    font-size: 16px;
-    margin-bottom: 5px;
+/* CARTE */
+
+.formation-card {
+    max-width: 305px;
+    margin-bottom: 50px;
 }
 
-.star{
-    color: #FFC700;
-    margin-bottom: 10px;
+/* IMAGE */
+
+.formation-image {
+    width: 100%;
+    height: 206px;
+    position: relative;
+    margin-bottom: 28px;
 }
 
-.formation button{
-    margin-top: 54px;
-    width: 225px;
-    height: 40px;
-    border-radius: 6px;
+.formation-image img {
+    width: 100%;
+    height: 206px;
+    object-fit: cover;
+    display: block;
+}
+
+/* PRIX */
+
+.prix {
+    position: absolute;
+    right: 12px;
+    bottom: -17px;
+
+    display: flex;
+    align-items: center;
+
     background-color: #152237;
     color: white;
+
+    width: 120px;
+    height: 31px;
+
+    padding: 8px 12px;
+    border-radius: 93px;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
+
+.prix del {
+    font-size: 10px;
+    font-weight: 400;
+}
+
+/* CONTENU DE LA CARTE */
+
+.formation-content {
+    padding: 0 16px;
+}
+
+/* TITRE DE FORMATION */
+
+.formation-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #152237;
+    font-family: montserrat;
+}
+
+/* FORMATEUR */
+
+.formateur {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 400;
+    font-family: montserrat;
+    color: #152237;
+}
+
+/* ETOILES */
+
+.star {
+    display: flex;
+    gap: 3px;
+    color: #f5bd00;
+    margin-bottom: 10px;
+}
+
+.star .fa-regular {
+    color: #ffe8a0;
+}
+
+/* DESCRIPTION */
+
+.description {
+    font-size: 16px;
+    font-weight: 400;
+    color: #152237;
+    font-family: montserrat;
+}
+
+/* BOUTON */
+
+.formations-button {
+    text-align: center;
+}
+
+.formations-button a {
+    display: inline-block;
+    background-color: #152237;
+    color: white;
+
+    text-decoration: none;
+    font-size: 16px;
+
+    padding: 14px 30px;
+    border-radius: 7px;
+
+    transition: 0.3s;
+}
+
+/* ============================= */
+/* SECTION FORMATIONS RECENTES   */
+/* ============================= */
+
+.formations-recentes {
+    padding: 45px 5.3%;
+    font-family: montserrat;
+    background-color: #152237;
+    margin-top: 50px;
+}
+
+/* TITRE */
+
+.formations-recentes h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 55px;
+    font-family: montserrat;
+    color: #ffffff;
+}
+
+/* CONTENEUR DES CARTES */
+
+.formations-recentes-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6%;
+}
+
+/* CARTE */
+
+.formation-recentes-card {
+    max-width: 305px;
+    margin-bottom: 50px;
+}
+
+/* IMAGE */
+
+.formation-image {
+    width: 100%;
+    height: 206px;
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.formation-image img {
+    width: 100%;
+    height: 206px;
+    object-fit: cover;
+    display: block;
+}
+
+/* PRIX */
+
+.prix {
+    position: absolute;
+    right: 12px;
+    bottom: -17px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: #152237;
+    color: white;
+
+    width: 120px;
+    height: 31px;
+
+    padding: 8px 12px;
+    border-radius: 93px;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.prix del {
+    font-size: 10px;
+    font-weight: 400;
+}
+
+/* CONTENU DE LA CARTE */
+
+.formation-recentes-content {
+    padding: 0 16px;
+}
+
+/* TITRE DE FORMATION */
+
+.formation-recentes-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: montserrat;
+}
+
+/* FORMATEUR */
+
+.formateur-recent {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 400;
+    font-family: montserrat;
+    color: #ffffff;
+}
+
+/* ETOILES */
+
+.star {
+    display: flex;
+    gap: 3px;
+    color: #f5bd00;
+    margin-bottom: 10px;
+}
+
+.star .fa-regular {
+    color: #ffe8a0;
+}
+
+/* DESCRIPTION */
+
+.description-recent {
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    font-family: montserrat;
+}
+
+/* BOUTON */
+
+.formations-button-recent {
+    text-align: center;
+}
+
+.formations-button-recent a {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #152237;
+
+    text-decoration: none;
+    font-size: 16px;
+
+    padding: 14px 30px;
+    border-radius: 7px;
+
+    transition: 0.3s;
+}
+
+
+

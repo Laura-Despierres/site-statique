@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <header>
@@ -36,37 +37,268 @@
         </section>
     </header>
 
-    <main>
-        <section class="formation">
-            <h2>Les formations populaire</h2>
+        
+<section class="formations">
+    <h2>Les formations populaires</h2>
 
-            <div class="formation-cards">
-                <article class="formation-card">
-                    <img src="images/img-course.png" alt="Fond vert">
+    <div class="formations-container">
 
-                    <h3>Parler en public</h3>
-                    <p class="intervenant">Sonia Lefèvre | Coach de prise de parole</p>
-                </article>
-
-                <article class="formation-card">
-                    <img src="images/img-course.png" alt="Fond vert">
-
-                    <h3>Gérer le stress</h3>
-                </article>
-
-                <article class="formation-card">
-                    <img src="images/img-course.png" alt="Fond vert">
-
-                    <h3>Travailler en équipe</h3>
-                </article>
-
-                <article class="formation-card">
-                    <img src="images/img-course.png" alt="Fond vert">
-
-                    <h3>Gérer son temps</h3>
-                </article>
+        <!-- Formation 1 -->
+        <div class="formation-card">
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
             </div>
-        </section>
-    </main>
+
+            <div class="formation-content">
+                <h3>Parler en public</h3>
+                <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="description">
+                    Gagnez en aisance et captez votre auditoire
+                </p>
+            </div>
+        </div>
+
+        <!-- Formation 2 -->
+        <div class="formation-card">
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-content">
+                <h3>Gérer le stress</h3>
+                <p class="formateur">Lucie Garnier | Formatrice</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                     <i class="fa-regular fa-star"></i>
+                </div>
+                <p class="description">
+                    Apprenez à rester serein face aux défis
+                </p>
+            </div>
+        </div>
+
+        <!-- Formation 3 -->
+        <div class="formation-card">
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-content">
+                <h3>Travailler en équipe</h3>
+                <p class="formateur">David Moreau | Expert</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="description">
+                    Collaborez efficacement, même à distance
+                </p>
+            </div>
+        </div>
+
+        <!-- Formation 4 -->
+        <div class="formation-card">
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-content">
+                <h3>Gérer son temps</h3>
+                <p class="formateur">Claire Dumas | Coach organisation</p>
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                     <i class="fa-regular fa-star"></i>
+                </div>
+                <p class="description">
+                    Optimisez vos journées et gagnez en efficacité
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="formations-button">
+        <a href="#">Voir plus de formations</a>
+    </div>
+
+</section>
+
+<!--section formation récente-->
+
+<section class="formations formations-recentes">
+
+    <h2>Les formations récentes</h2>
+
+    <div class="formations-recentes-container">
+
+        <!-- Formation 1 -->
+        <div class="formation-recentes-card">
+
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-recentes-content">
+
+                <h3>Mieux communiquer</h3>
+
+                <p class="formateur-recent">
+                    Julien Martel | Coach en comm.
+                </p>
+
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="description-recent">
+                    Améliorez vos échanges et votre impact relationnel
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Formation 2 -->
+        <div class="formation-recentes-card">
+
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-recentes-content">
+
+                <h3>Maîtriser ses émotions</h3>
+
+                <p class="formateur-recent">
+                    Amel Benali | Psy. du travail
+                </p>
+
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <p class="description-recent">
+                    Développez calme et intelligence émotionnelle
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Formation 3 -->
+        <div class="formation-recentes-card">
+
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-recentes-content">
+
+                <h3>Résoudre les problèmes</h3>
+
+                <p class="formateur-recent">
+                    Thomas Rivière | Expert
+                </p>
+
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+
+                <p class="description-recent">
+                    Analysez, décidez et trouvez des solutions durables
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Formation 4 -->
+        <div class="formation-recentes-card">
+
+            <div class="formation-image">
+                <img src="../images/img-course.png" alt="fond vert">
+                <span class="prix">
+                    15,99 € <del>60 €</del>
+                </span>
+            </div>
+
+            <div class="formation-recentes-content">
+
+                <h3>Leadership positif</h3>
+
+                <p class="formateur-recent">
+                    Marc Nguyen | Consultant
+                </p>
+
+                <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+
+                <p class="description-recent">
+                    Inspirez, motivez et fédérez votre équipe
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="formations-button-recent">
+        <a href="#">Voir plus de formations</a>
+    </div>
+
+</section>
+
+
 </body>
 </html>
