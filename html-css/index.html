@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,9 +9,12 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
+
 <body>
     <header>
         <nav class="navbar">
@@ -20,7 +24,7 @@
 
             <p>les formations</p>
 
-            <input id="search"  type="search" placeholder="Rechercher">
+            <input id="search" type="search" placeholder="Rechercher">
 
             <div class="btn">
                 <button>connexion</button>
@@ -37,24 +41,277 @@
         </section>
     </header>
 
-        
-<section class="formations">
-    <h2>Les formations populaires</h2>
 
-    <div class="formations-container">
+    <section class="formations">
+        <h2>Les formations populaires</h2>
 
-        <!-- Formation 1 -->
-        <div class="formation-card">
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
+        <div class="formations-container">
+
+            <!-- Formation 1 -->
+            <div class="formation-card">
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-content">
+                    <h3>Parler en public</h3>
+                    <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="description">
+                        Gagnez en aisance et captez votre auditoire
+                    </p>
+                </div>
             </div>
 
-            <div class="formation-content">
-                <h3>Parler en public</h3>
-                <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
+            <!-- Formation 2 -->
+            <div class="formation-card">
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-content">
+                    <h3>Gérer le stress</h3>
+                    <p class="formateur">Lucie Garnier | Formatrice</p>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="description">
+                        Apprenez à rester serein face aux défis
+                    </p>
+                </div>
+            </div>
+
+            <!-- Formation 3 -->
+            <div class="formation-card">
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-content">
+                    <h3>Travailler en équipe</h3>
+                    <p class="formateur">David Moreau | Expert</p>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="description">
+                        Collaborez efficacement, même à distance
+                    </p>
+                </div>
+            </div>
+
+            <!-- Formation 4 -->
+            <div class="formation-card">
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-content">
+                    <h3>Gérer son temps</h3>
+                    <p class="formateur">Claire Dumas | Coach organisation</p>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="description">
+                        Optimisez vos journées et gagnez en efficacité
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="formations-button">
+            <a href="#">Voir plus de formations</a>
+        </div>
+
+    </section>
+
+    <!--section formation récente-->
+
+    <section class="formations formations-recentes">
+
+        <h2>Les formations récentes</h2>
+
+        <div class="formations-container">
+
+            <!-- Formation 1 -->
+            <div class="formation-card">
+
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix-recent">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-recente-content">
+
+                    <h3>Mieux communiquer</h3>
+
+                    <p class="formateur-recent">
+                        Julien Martel | Coach en comm.
+                    </p>
+
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="description-recent">
+                        Améliorez vos échanges et votre impact relationnel
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Formation 2 -->
+            <div class="formation-card">
+
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix-recent">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-recente-content">
+
+                    <h3>Maîtriser ses émotions</h3>
+
+                    <p class="formateur-recent">
+                        Amel Benali | Psy. du travail
+                    </p>
+
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="description-recent">
+                        Développez calme et intelligence émotionnelle
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Formation 3 -->
+            <div class="formation-card">
+
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix-recent">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-recente-content">
+
+                    <h3>Résoudre les problèmes</h3>
+
+                    <p class="formateur-recent">
+                        Thomas Rivière | Expert
+                    </p>
+
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+
+                    <p class="description-recent">
+                        Analysez, décidez et trouvez des solutions durables
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Formation 4 -->
+            <div class="formation-card">
+
+                <div class="formation-image">
+                    <img src="../images/img-course.png" alt="fond vert">
+                    <span class="prix-recent">
+                        15,99 € <del>60 €</del>
+                    </span>
+                </div>
+
+                <div class="formation-recente-content">
+
+                    <h3>Leadership positif</h3>
+
+                    <p class="formateur-recent">
+                        Marc Nguyen | Consultant
+                    </p>
+
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+
+                    <p class="description-recent">
+                        Inspirez, motivez et fédérez votre équipe
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="formations-recente-button">
+            <a href="#">Voir plus de formations</a>
+        </div>
+
+    </section>
+
+    <!--section avis client-->
+
+    <section class="avis-client">
+        <h2>avis clients</h2>
+
+        <div class="clients-container">
+            <div class="client1">
+                <img src="../images/juliette.png" alt="Juliette">
+                <h3>Juliette</h3>
                 <div class="star">
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
@@ -62,49 +319,17 @@
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                 </div>
-                <p class="description">
-                    Gagnez en aisance et captez votre auditoire
+                <p>
+                    J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et
+                    projets pratiques qui m’ont permis d’appliquer immédiatement les notions.
+                    L’interface est claire et la progression est motivante — parfait pour se former en
+                    autonomie.
                 </p>
             </div>
-        </div>
 
-        <!-- Formation 2 -->
-        <div class="formation-card">
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-content">
-                <h3>Gérer le stress</h3>
-                <p class="formateur">Lucie Garnier | Formatrice</p>
-                <div class="star">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                     <i class="fa-regular fa-star"></i>
-                </div>
-                <p class="description">
-                    Apprenez à rester serein face aux défis
-                </p>
-            </div>
-        </div>
-
-        <!-- Formation 3 -->
-        <div class="formation-card">
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-content">
-                <h3>Travailler en équipe</h3>
-                <p class="formateur">David Moreau | Expert</p>
+            <div class="client2">
+                <img src="../images/camille.png" alt="Camille">
+                <h3>Camille</h3>
                 <div class="star">
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
@@ -112,239 +337,18 @@
                     <i class="fa-solid fa-star"></i>
                     <i class="fa-solid fa-star"></i>
                 </div>
-                <p class="description">
-                    Collaborez efficacement, même à distance
+                <p>
+                    Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le
+                    support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et
+                    progresser rapidement.
                 </p>
             </div>
         </div>
+    </section>
 
-        <!-- Formation 4 -->
-        <div class="formation-card">
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-content">
-                <h3>Gérer son temps</h3>
-                <p class="formateur">Claire Dumas | Coach organisation</p>
-                <div class="star">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                     <i class="fa-regular fa-star"></i>
-                </div>
-                <p class="description">
-                    Optimisez vos journées et gagnez en efficacité
-                </p>
-            </div>
-        </div>
-
-    </div>
-
-    <div class="formations-button">
-        <a href="#">Voir plus de formations</a>
-    </div>
-
-</section>
-
-<!--section formation récente-->
-
-<section class="formations formations-recentes">
-
-    <h2>Les formations récentes</h2>
-
-    <div class="formations-recentes-container">
-
-        <!-- Formation 1 -->
-        <div class="formation-recentes-card">
-
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-recentes-content">
-
-                <h3>Mieux communiquer</h3>
-
-                <p class="formateur-recent">
-                    Julien Martel | Coach en comm.
-                </p>
-
-                <div class="star">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                </div>
-
-                <p class="description-recent">
-                    Améliorez vos échanges et votre impact relationnel
-                </p>
-
-            </div>
-        </div>
-
-        <!-- Formation 2 -->
-        <div class="formation-recentes-card">
-
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-recentes-content">
-
-                <h3>Maîtriser ses émotions</h3>
-
-                <p class="formateur-recent">
-                    Amel Benali | Psy. du travail
-                </p>
-
-                <div class="star">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                </div>
-
-                <p class="description-recent">
-                    Développez calme et intelligence émotionnelle
-                </p>
-
-            </div>
-        </div>
-
-        <!-- Formation 3 -->
-        <div class="formation-recentes-card">
-
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-recentes-content">
-
-                <h3>Résoudre les problèmes</h3>
-
-                <p class="formateur-recent">
-                    Thomas Rivière | Expert
-                </p>
-
-                <div class="star">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                </div>
-
-                <p class="description-recent">
-                    Analysez, décidez et trouvez des solutions durables
-                </p>
-
-            </div>
-        </div>
-
-        <!-- Formation 4 -->
-        <div class="formation-recentes-card">
-
-            <div class="formation-image">
-                <img src="../images/img-course.png" alt="fond vert">
-                <span class="prix">
-                    15,99 € <del>60 €</del>
-                </span>
-            </div>
-
-            <div class="formation-recentes-content">
-
-                <h3>Leadership positif</h3>
-
-                <p class="formateur-recent">
-                    Marc Nguyen | Consultant
-                </p>
-
-                <div class="star">
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star"></i>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                </div>
-
-                <p class="description-recent">
-                    Inspirez, motivez et fédérez votre équipe
-                </p>
-
-            </div>
-        </div>
-
-    </div>
-
-    <div class="formations-button-recent">
-        <a href="#">Voir plus de formations</a>
-    </div>
-
-</section>
-
-<!--section avis client-->
-
-<section class="avis-client">
-    <h2>avis clients</h2>
-
-    <div class="clients-container">
-        <div class="client1">
-            <img src="../images/juliette.png" alt="Juliette">
-            <h3>Juliette</h3>
-            <div class="star">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-            </div>
-            <p>
-                J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et 
-                projets pratiques qui m’ont permis d’appliquer immédiatement les notions. 
-                L’interface est claire et la progression est motivante — parfait pour se former en 
-                autonomie.
-            </p>
-        </div>
-
-        <div class="client2">
-            <img src="../images/camille.png" alt="Camille">
-            <h3>Camille</h3>
-            <div class="star">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-            </div>
-            <p>
-                Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le 
-                support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et 
-                progresser rapidement.
-            </p>
-        </div>
-    </div>
-</section>
-
-<section class="avantage">
-    <div id="colonne-texte">
-        <h2>les avantages klivio</h2>
+    <section class="avantage">
+        <div id="colonne-texte">
+            <h2>les avantages klivio</h2>
 
             <div class="flex">
                 <i class="fa-solid fa-arrow-up-long"></i>
@@ -355,7 +359,7 @@
                 <i class="fa-solid fa-pen"></i>
                 <p>Exercices et QCM pour la mise en pratique</p>
             </div>
-            
+
             <div class="flex">
                 <i class="fa-solid fa-download"></i>
                 <p>Possibilité de télécharger/imprimer les formations</p>
@@ -375,21 +379,21 @@
                 <i class="fa-regular fa-comment-dots"></i>
                 <p>Espaces d’échanges dédiés pour poser ses questions sur les formations</p>
             </div>
-    </div>
-        
-    <div id="colonne-image">
-        <img src="../images/avantages.png" alt="Images section avantage">
-    </div>
+        </div>
 
-</section>
+        <div id="colonne-image">
+            <img src="../images/avantages.png" alt="Images section avantage">
+        </div>
 
-<section class="créations">
-    <div id="colonne-image">
-        <img src="../images/become-author.png" alt="Images section avantage">
-    </div>
+    </section>
 
-    <div id="colonne-texte">
-        <h2>créer vos formations avec klivio</h2>
+    <section class="créations">
+        <div id="colonne-image">
+            <img src="../images/become-author.png" alt="Images section avantage">
+        </div>
+
+        <div id="colonne-texte">
+            <h2>créer vos formations avec klivio</h2>
 
             <div class="flex">
                 <i class="fa-solid fa-hand-holding-dollar" id="crea"></i>
@@ -400,7 +404,7 @@
                 <i class="fa-regular fa-heart" id="crea"></i>
                 <p>Mise en avant sur la plateforme</p>
             </div>
-            
+
             <div class="flex">
                 <i class="fa-solid fa-pencil" id="crea"></i>
                 <p>Contrôle total sur le cours : contenu, prix</p>
@@ -409,7 +413,8 @@
             <div class="flex">
                 <i class="fa-solid fa-gear" id="crea"></i>
                 <p>
-                    Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi 
+                    Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos,
+                    téléchargement en PDF, suivi
                     des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc
                 </p>
             </div>
@@ -420,46 +425,115 @@
                     Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur
                 </p>
             </div>
-    </div>
-</section>
+        </div>
+    </section>
 
-<section class="apropos">
-    <div id="colonne-droite">
-        <h2>à propos de klivio</h2>
-        <p>
-            Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous 
-            engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur 
-            travail. 
-        </p>
+    <section class="apropos">
+        <div id="colonne-gauche">
+            <h2>à propos de klivio</h2>
+            <p>
+                Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous
+                nous
+                engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité
+                de leur
+                travail.
+            </p>
 
-        <p>
-            Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers 
-            sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que 
-            les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable,
-            guidant notre mission d'offrir des opportunités d'apprentissage de qualité
-        </p>
-    </div>
+            <p>
+                Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer
+                divers
+                sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations
+                que
+                les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et
+                équitable,
+                guidant notre mission d'offrir des opportunités d'apprentissage de qualité
+            </p>
+        </div>
 
-    <div id="colonne-gauche">
-        <img src="../images/logo.png" alt="logo Klivio">
-    </div>
-</section>
+        <div id="colonne-droite">
+            <img src="../images/logo.png" alt="logo Klivio">
+        </div>
+    </section>
 
-<section class="contact">
-    <h2>nous contacter</h2>
-     <form>
-        <input type="text" placeholder="Nom">
+    <section class="contact">
 
-        <input type="email" placeholder="Email">
+        <div class="col">
+            <h2>nous contacter</h2>
 
-        <textarea name="message" placeholder="Votre message"></textarea>
+            <div class="spacer"></div>
 
-        <button>Envoyer</button>
-     </form>
-</section>
+            <form>
+                <div class="input">
+                    <input type="text" placeholder="Nom" class="nom">
 
-<footer>
-    
-</footer>
+                    <input type="email" placeholder="Email" class="email">
+                </div>
+
+                <textarea name="message" placeholder="Votre message" class="message"></textarea>
+
+                <div class="form-btn">
+                    <button>Envoyer</button>
+                </div>
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-one">
+            <img src="../images/logo.png" alt="logo klivio">
+
+            <div class="mention-legal">
+                <h2>mention légale</h2>
+                <ul>
+                    <li>CGU</li>
+                    <li>CGV</li>
+                    <li>FAQ</li>
+                    <li>contact</li>
+                </ul>
+            </div>
+
+            <div class="coordonnees">
+                <h2>Coordonées</h2>
+                <ul>
+                    <div class="flex">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <li>1 place république,75003 Paris</li>
+                    </div>
+                    <div class="flex">
+                        <i class="fa-solid fa-phone"></i>
+                        <li>01.02.03.04.05</li>
+                    </div>
+                    <div class="flex">
+                        <i class="fa-solid fa-envelope"></i>
+                        <li>contact@klivio.fr</li>
+                    </div>
+                </ul>
+            </div>
+
+            <div class="footer-btn">
+                <button>connexion</button>
+                <button class="inscription">inscription</button>
+            </div>
+
+        </div>
+
+        <div class="footer-spacer"></div>
+
+        <div class="sous-spacer">
+            <p>© Klivio - 2025</p>
+
+            <div class="reseau">
+                <p>Suivez - nous</p>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+        </div>
+
+
+    </footer>
 </body>
+
 </html>

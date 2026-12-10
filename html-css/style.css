@@ -1,2 +1,647 @@
+/* =========================
+   CONFIGURATION GÉNÉRALE
+========================= */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
 
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: auto;
+}
 
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background-color: #152237;
+    height: 5.5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo img {
+    height: 1.938rem;
+    width: 5.25rem;
+}
+
+.inscription {
+    background: linear-gradient(to right, #44DD8A, #15B7E2)
+}
+
+.btn {
+    display: flex;
+    gap: 1.188rem;
+
+    button {
+        width: 8.125rem;
+        height: 2.5rem;
+        border-radius: 0.375rem;
+        border: none;
+    }
+}
+
+.navbar p {
+    color: #ffffff;
+    font-family: montserrat;
+    font-weight: 500;
+    font-size: 0.938rem;
+}
+
+#search {
+    width: 29.813rem;
+    height: 2.5rem;
+    background-color: #152237;
+    border: 1px solid white;
+    border-radius: 0.375rem;
+}
+
+#search::placeholder {
+    color: white;
+    padding: 0 17px;
+}
+
+/* =========================
+   ACCUEIL (HERO)
+========================= */
+.hero {
+    min-height: 28.188rem;
+    background-image:
+        linear-gradient(to right,
+            #44DD8Ad0,
+            #15B7E2d0),
+        url("../images/bg-header.png");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    color: #152237;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: montserrat;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 1.375rem;
+    font-family: montserrat;
+}
+
+.hero-content button {
+    width: 8.125rem;
+    height: 2.5rem;
+    border-radius: 0.375rem;
+    border: none;
+}
+
+/* =========================
+   SECTION FORMATION
+========================= */
+.formations {
+    font-family: montserrat;
+    background-color: #ffffff;
+    padding: 45px 10%;
+}
+
+.formations h2 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 3.438rem;
+    font-family: montserrat;
+    color: #152237;
+}
+
+.formations-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 2200px;
+}
+
+.formation-card {
+    max-width: 19.063rem;
+    margin-bottom: 3.125rem;
+}
+
+.formation-image {
+    width: 100%;
+    height: 12.875rem;
+    position: relative;
+    margin-bottom: 1.75rem;
+}
+
+.formation-image img {
+    width: 100%;
+    height: 206px;
+    object-fit: cover;
+    display: block;
+}
+
+.prix {
+    position: absolute;
+    right: 0.75rem;
+    bottom: -17px;
+    display: flex;
+    align-items: center;
+    background-color: #152237;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 93px;
+    font-weight: 700;
+}
+
+.prix del {
+    font-size: 10px;
+    font-weight: 400;
+    padding-left: 5px;
+}
+
+.formation-content {
+    padding: 0 16px;
+}
+
+.formation-content h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #152237;
+    font-family: montserrat;
+}
+
+.formateur {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    font-weight: 400;
+    font-family: montserrat;
+    color: #152237;
+}
+
+.star {
+    display: flex;
+    gap: 0.188rem;
+    color: #f5bd00;
+    margin-bottom: 10px;
+}
+
+.star .fa-regular {
+    color: #ffe8a0;
+}
+
+.description {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #152237;
+    font-family: montserrat;
+}
+
+.formations-button {
+    text-align: center;
+}
+
+.formations-button a {
+    display: inline-block;
+    background-color: #152237;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 14px 30px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+/* ==============================
+   SECTION FORMATION RECENTES
+============================== */
+
+.formations-recentes {
+    font-family: montserrat;
+    background-color: #152237;
+}
+
+.formations-recentes h2 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 3.438rem;
+    font-family: montserrat;
+    color: #ffffff;
+}
+
+.prix-recent {
+    position: absolute;
+    right: 0.75rem;
+    bottom: -17px;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    color: #152237;
+    padding: 8px 12px;
+    border-radius: 93px;
+    font-weight: 700;
+}
+
+.prix-recent del {
+    font-size: 10px;
+    font-weight: 400;
+    padding-left: 5px;
+}
+
+.formation-recente-content h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: montserrat;
+}
+
+.formateur-recent {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    font-weight: 400;
+    font-family: montserrat;
+    color: #ffffff;
+}
+
+.description-recent {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #ffffff;
+    font-family: montserrat;
+}
+
+.formations-recente-button {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.formations-recente-button a {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #152237;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 14px 30px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+/* =========================
+   SECTION AVIS CLIENT
+========================= */
+.avis-client {
+    padding: 45px 10%;
+    font-family: montserrat;
+    background-color: #ffffff;
+}
+
+.avis-client h2 {
+    font-size: 2.5rem;
+    font-family: montserrat;
+    text-align: center;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 66px;
+}
+
+.clients-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.clients-container img {
+    border-radius: 50%;
+    width: 8.688rem;
+    height: 8.688rem;
+}
+
+.clients-container h3 {
+    font-size: 1.5rem;
+    font-family: montserrat;
+    font-weight: 700;
+}
+
+.clients-container p {
+    font-size: 1rem;
+    font-family: montserrat;
+    font-weight: 400;
+}
+
+/* =========================
+   SECTION AVANTAGE
+========================= */
+.avantage {
+    padding: 45px 10%;
+    font-family: montserrat;
+    background-color: #F5F5F5;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.fa-arrow-up-long {
+    transform: rotate(45deg);
+}
+
+.avantage h2 {
+    font-size: 2.5rem;
+    font-family: montserrat;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 43px;
+}
+
+#colonne-texte p {
+    font-size: 1.5rem;
+    font-family: montserrat;
+    font-weight: 400;
+    max-width: 620px;
+    margin-bottom: 15px;
+}
+
+#colonne-texte i {
+    color: #44DD8A;
+    font-size: 1.875rem;
+    margin-right: 35px;
+}
+
+.flex {
+    display: flex;
+}
+
+/* =========================
+   SECTION CREATION
+========================= */
+
+.créations {
+    padding: 45px 10%;
+    font-family: montserrat;
+    background-color: #44DD8A;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+}
+
+.créations h2 {
+    font-size: 2rem;
+    font-family: montserrat;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 43px;
+}
+
+#colonne-texte #crea {
+    color: #FFFFFF;
+    font-size: 1.875rem;
+    margin-right: 35px;
+}
+
+/* =========================
+   SECTION A PROPOS
+========================= */
+.apropos {
+    font-family: montserrat;
+    display: flex;
+    flex-wrap: wrap;
+    height: 740px;
+
+}
+
+#colonne-gauche {
+    background-color: #F5F5F5;
+    flex: 0 0 50%;
+    box-sizing: border-box;
+    padding: 45px 5%;
+}
+
+#colonne-gauche h2 {
+    font-family: montserrat;
+    font-weight: 900;
+    font-size: 2.5rem;
+    margin-bottom: 41px;
+    color: #152237;
+    margin-top: 140px;
+    text-align: center;
+}
+
+#colonne-gauche p {
+    font-family: montserrat;
+    font-weight: 400;
+    font-size: 1.125rem;
+    color: #152237;
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+#colonne-droite {
+    background-color: #152237;
+    flex: 0 0 50%;
+    box-sizing: border-box;
+    padding: 45px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#colonne-droite img {
+    width: 430px;
+    height: 155px;
+}
+
+/* =========================
+   SECTION CONTACT
+========================= */
+.contact {
+    padding: 45px 10%;
+    font-family: montserrat;
+}
+
+.contact h2 {
+    font-family: montserrat;
+    font-weight: 900;
+    font-size: 2.5rem;
+    color: #152237;
+    text-align: center;
+    margin-bottom: 39px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.spacer {
+    width: 350px;
+    border-top: #44DD8A;
+    border-style: solid;
+    border-width: 0.5px;
+    margin-bottom: 55px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.input {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nom {
+    background-color: #152237;
+    width: 599px;
+    height: 45.25px;
+}
+
+.email {
+    background-color: #152237;
+    width: 599px;
+    height: 45.25px;
+}
+
+.message {
+    width: 1335.91px;
+    height: 194.63px;
+    margin-top: 56.7px;
+    background-color: #152237;
+}
+
+.message::placeholder {
+    color: white;
+    padding: 0 17px;
+    font-size: 15px;
+}
+
+.nom::placeholder {
+    color: white;
+    padding: 0 17px;
+    font-size: 15px;
+}
+
+.email::placeholder {
+    color: white;
+    padding: 0 17px;
+    font-size: 15px;
+}
+
+.form-btn button {
+    width: 351.55px;
+    height: 45px;
+    background-color: #44DD8A;
+    border: none;
+}
+
+.form-btn {
+    margin-top: 51px;
+    display: flex;
+    justify-content: center;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: #152237;
+    padding: 45px 10%;
+}
+
+.footer-one {
+    margin-bottom: 28px;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer img {
+    width: 243px;
+    height: 87px;
+}
+
+.mention-legal {
+    color: white;
+}
+
+.mention-legal h2 {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.mention-legal ul {
+    list-style: none;
+    line-height: 1.5;
+}
+
+.coordonnees {
+    color: white;
+}
+
+.coordonnees h2 {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.flex {
+    gap: 10px;
+}
+
+.coordonnees ul {
+    list-style: none;
+    line-height: 1.5;
+}
+
+.footer-spacer {
+    width: 1482px;
+    border-top: #44DD8A;
+    border-style: solid;
+    border-width: 2px;
+    margin-bottom: 55px;
+}
+
+.footer-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    button {
+        width: 130px;
+        height: 40px;
+        border-radius: 6px;
+        border: none;
+    }
+}
+
+.sous-spacer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.reseau {
+    display: flex;
+    gap: 24px;
+}
+
+.sous-spacer p {
+    color: white;
+    font-size: 15px;
+    font-family: montserrat;
+    font-weight: 400;
+}
+
+.reseau i {
+    width: 30px;
+    height: 30px;
+    color: white;
+}
