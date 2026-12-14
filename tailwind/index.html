@@ -18,30 +18,25 @@
 
 <body>
     <header>
-        <nav class="navbar">
-            <div class="logo">
-                <img src="../images/logo.png" alt="Logo de Klivio">
+        <nav class="flex bg-black h-auto justify-between px-8 py-5">
+            <div>
+                <img class="w-full h-10" src="../images/logo.png" alt="Logo de Klivio">
             </div>
 
-            <!-- <input type="checkbox" id="menu-toggle" class="menu-toggle"> -->
-            <label for="menu-toggle" class="burger" aria-label="Ouvrir le menu">☰</label>
+            <p class="text-white">les formations</p>
 
-            <p>les formations</p>
+            <input id="search" type="search" placeholder="Rechercher" class="text-white">
 
-            <input id="search" type="search" placeholder="Rechercher">
-
-            <div class="btn">
-                <button>connexion</button>
-                <button class="inscription">inscription</button>
+            <div>
+                <button class="bg-cyan-200 h-px-20">connexion</button>
+                <button class="bg-red-200">inscription</button>
             </div>
         </nav>
 
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Klivio, l’allié de votre progression</h1>
-                <p>Les meilleures formations sur le développement personnel</p>
-                <button>En savoir plus</button>
-            </div>
+        <section class="flex flex-col gap-2 p-20 items-center bg-[url('../images/bg-header.png')] bg-cover bg-center min-h-[300px]">
+                <h1 class="text-4xl text-center">Klivio, l’allié de votre progression</h1>
+                <p class="text-center text-xl">Les meilleures formations sur le développement personnel</p>
+                <button class="bg-black text-white p-3">En savoir plus</button>
         </section>
     </header>
 
@@ -49,7 +44,7 @@
     <section class="formations">
         <h2>Les formations populaires</h2>
 
-        <div class="formations-container">
+        <div class="grid grid-cols-4 gap-2">
 
             <!-- Formation 1 -->
             <div class="formation-card">
@@ -165,7 +160,7 @@
 
         <h2>Les formations récentes</h2>
 
-        <div class="formations-container">
+        <div class="grid grid-cols-4 gap-2">
 
             <!-- Formation 1 -->
             <div class="formation-card">
