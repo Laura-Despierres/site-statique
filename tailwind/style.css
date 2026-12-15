@@ -1,23 +1,15 @@
         section {
             padding: 40px;
         }
+
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: Georgia, 'Times New Roman', Times, serif;
         }
 
         html {
             scroll-behavior: smooth;
         }
 
-        .formation-card {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .formation-card:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.10);
-        }
-
         .star {
-            color: #fbbf24;
+            color: darkcyan;
         }
