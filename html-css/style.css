@@ -33,6 +33,10 @@ a {
     width: 5.25rem;
 }
 
+.menu-checkbox {
+    display: none;
+}
+
 .inscription {
     background: linear-gradient(to right, #44DD8A, #15B7E2)
 }
