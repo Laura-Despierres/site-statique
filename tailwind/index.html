@@ -23,19 +23,20 @@
     <!-- ================= HEADER ================= -->
     <header>
 
+
         <nav class="bg-white px-4 sm:px-8 lg:px-16 py-4 flex flex-wrap items-center justify-between gap-3 sm:gap-5">
 
-            <div class="logo">
+            <div class="w-20">
                 <img src="../images/logo.png" alt="Logo de Klivio"
                     class="h-8 sm:h-10 w-auto object-contain bg-gray-200">
             </div>
 
             <p
-                class="order-3 w-full text-center border-t border-slate-100 pt-3 sm:order-none sm:w-auto sm:border-none sm:pt-0 font-semibold text-cyan-600 hover:text-cyan-300 transition">
+                class="order-3 w-full text-center border-t border-slate-100 pt-3 sm:order-none sm:w-auto sm:border-none sm:pt-0 font-semibold text-cyan-600">
                 les formations</p>
 
             <input id="search" type="search" placeholder="Rechercher"
-                class="w-100 rounded-full bg-white border border-slate-700 px-5 py-2 text-black w-2">
+                class="w-full sm:w-auto flex-1 max-w-md rounded-full bg-white border border-slate-700 px-5 py-2 text-black">
 
             <div class="flex items-center gap-2 sm:gap-3">
                 <button
@@ -49,6 +50,7 @@
                 </button>
             </div>
         </nav>
+
 
         <section class="flex items-center justify-center text-center px-4 bg-cover bg-center"
             style="background-image: linear-gradient(rgba(15,23,42,0.65), rgba(15,23,42,0.75)), url('../images/bg-header.png');">
@@ -643,86 +645,97 @@
     <!-- ================= FOOTER ================= -->
 
     <footer
-        class="bg-white text-cyan-400 px-4 sm:px-8 lg:px-16 pt-12 sm:pt-16 pb-8grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 pb-10 sm:pb-12">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 pb-10 sm:pb-12">
+        class="bg-white text-cyan-400 px-4 sm:px-8 lg:px-16 pt-12 sm:pt-16 pb-8grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 pb-10 sm:pb-12">
 
-            <img src="../images/logo.png" alt="logo klivio" class="h-14 sm:h-20 w-auto mb-6 sm:mb-10 bg-gray-200">
+        <div class="flex flex-col">
 
-            <div class="md: flex flex-col items-center">
-                <h2 class="font-bold text-lg sm:text-xl mb-4 sm:mb-6">
-                    mention légale
-                </h2>
-                <ul class="space-y-3 sm:space-y-4 text-slate-400">
-                    <li class="text-cyan-600 hover:text-cyan-300 transition">
-                        CGU
-                    </li>
-                    <li class="text-cyan-600 hover:text-cyan-300 transition">
-                        CGV
-                    </li>
-                    <li class="text-cyan-600 hover:text-cyan-300 transition">
-                        FAQ
-                    </li>
-                    <li class="text-cyan-600 hover:text-cyan-300 transition">
-                        contact
-                    </li>
-                </ul>
+            <div
+                class=" border-t border-cyan-600 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4 sm:gap-6">
+
+
+                <img src="../images/logo.png" alt="logo klivio"
+                    class="h-14 sm:h-20 w-auto mb-6 sm:mb-10 bg-gray-200 max-md:w-40">
+
+                <div class="md: flex flex-col items-center">
+
+                    <h2 class="font-bold text-lg sm:text-xl mb-4 sm:mb-6">
+                        mention légale
+                    </h2>
+
+                    <ul class="space-y-3 sm:space-y-4 text-slate-400">
+                        <li class="text-cyan-600 transition">
+                            CGU
+                        </li>
+                        <li class="text-cyan-600 transition">
+                            CGV
+                        </li>
+                        <li class="text-cyan-600 transition">
+                            FAQ
+                        </li>
+                        <li class="text-cyan-600 transition">
+                            contact
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="md: flex flex-col items-center">
+
+                    <h2 class="font-bold text-lg sm:text-xl mb-4 sm:mb-6">
+                        Coordonées
+                    </h2>
+
+                    <ul class="space-y-3 sm:space-y-4 text-slate-400">
+                        <div class="flex gap-3 items-start sm:items-center text-cyan-600">
+                            <i class="fa-solid fa-location-dot text-cyan-400 mt-1 sm:mt-0 shrink-0"></i>
+                            <li>1 place république,75003 Paris</li>
+                        </div>
+
+                        <div class="flex gap-3 items-start sm:items-center text-cyan-600">
+                            <i class="fa-solid fa-phone text-cyan-400 shrink-0"></i>
+                            <li>01.02.03.04.05</li>
+                        </div>
+
+                        <div class="flex gap-3 items-start sm:items-center text-cyan-600">
+                            <i class="fa-solid fa-envelope text-cyan-400 shrink-0"></i>
+                            <li>contact@klivio.fr</li>
+                        </div>
+                    </ul>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 sm: flex flex-col">
+                    <button class="border border-cyan-600 text-cyan-600 px-4 py-2.5 sm:px-5 sm:py-3 transition">
+                        connexion
+                    </button>
+                    <button class="bg-cyan-600 text-slate-950  px-4 py-2.5 sm:px-5 sm:py-3 transition">
+                        inscription
+                    </button>
+                </div>
+
             </div>
 
-            <div class="md: flex flex-col items-center">
-                <h2 class="font-bold text-lg sm:text-xl mb-4 sm:mb-6">
-                    Coordonées
-                </h2>
+            <div class="footer-spacer"></div>
 
-                <ul class="space-y-3 sm:space-y-4 text-slate-400">
-                    <div class="flex gap-3 items-start sm:items-center text-cyan-600">
-                        <i class="fa-solid fa-location-dot text-cyan-400 mt-1 sm:mt-0 shrink-0"></i>
-                        <li>1 place république,75003 Paris</li>
-                    </div>
+            <div
+                class="border-t border-cyan-600 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4 sm:gap-6">
 
-                    <div class="flex gap-3 items-start sm:items-center text-cyan-600">
-                        <i class="fa-solid fa-phone text-cyan-400 shrink-0"></i>
-                        <li>01.02.03.04.05</li>
-                    </div>
-
-                    <div class="flex gap-3 items-start sm:items-center text-cyan-600">
-                        <i class="fa-solid fa-envelope text-cyan-400 shrink-0"></i>
-                        <li>contact@klivio.fr</li>
-                    </div>
-                </ul>
-            </div>
-
-            <div class="flex flex-wrap items-center gap-3">
-                <button class="border border-cyan-600 text-cyan-600 px-4 py-2.5 sm:px-5 sm:py-3 transition">
-                    connexion
-                </button>
-                <button class="bg-cyan-600 text-slate-950  px-4 py-2.5 sm:px-5 sm:py-3 transition">
-                    inscription
-                </button>
-            </div>
-
-        </div>
-
-        <div class="footer-spacer"></div>
-
-        <div
-            class="border-t border-cyan-600 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4 sm:gap-6">
-
-            <p class="text-cyan-600 text-sm sm:text-base italic">
-                © Klivio - 2025
-            </p>
-
-            <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-5">
-
-                <p class="text-cyan-600 text-sm sm:text-base">
-                    Suivez - nous
+                <p class="text-cyan-600 text-sm sm:text-base italic">
+                    © Klivio - 2025
                 </p>
 
-                <i class="fa-brands fa-facebook text-xl"></i>
-                <i class="fa-brands fa-x-twitter text-xl"></i>
-                <i class="fa-brands fa-instagram text-xl"></i>
-                <i class="fa-brands fa-linkedin-in text-xl"></i>
+                <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-5">
+
+                    <p class="text-cyan-600 text-sm sm:text-base">
+                        Suivez - nous
+                    </p>
+
+                    <i class="fa-brands fa-facebook text-xl"></i>
+                    <i class="fa-brands fa-x-twitter text-xl"></i>
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                    <i class="fa-brands fa-linkedin-in text-xl"></i>
+                </div>
             </div>
         </div>
+
 
 
     </footer>
