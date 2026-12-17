@@ -13,7 +13,6 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -23,9 +22,14 @@
                 <img src="../images/logo.png" alt="Logo de Klivio">
             </div>
 
-            <!-- <input type="checkbox" id="menu-toggle" class="menu-toggle"> -->
-            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-            <label for="menu-toggle" class="burger" aria-label="Ouvrir le menu">☰</label>
+            <button id="hamburger-btn">☰</button>
+            <nav id="nav-menu" class="menu">
+                <ul>
+                    <li><a href="#formations">formations</a></li>
+                    <li><a href="#connxion">connexion</a></li>
+                    <li><a href="#inscription">inscription</a></li>
+                </ul>
+            </nav>
 
             <p>les formations</p>
 
@@ -47,7 +51,7 @@
     </header>
 
 
-    <section class="formations">
+    <section class="formations" id="formations">
         <h2>Les formations populaires</h2>
 
         <div class="formations-container">
@@ -542,6 +546,7 @@
 
 
     </footer>
+    <script src="script.js" defer></script>
 </body>
 
 </html>

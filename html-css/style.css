@@ -73,12 +73,18 @@ a {
     padding: 0 17px;
 }
 
-.menu-toggle,
-.burger {
+#hamburger-btn {
     cursor: pointer;
-    color: white;
     display: none;
 }
+
+
+.menu {
+    display: none;
+    /* Caché par défaut */
+}
+
+
 
 /* =========================
    ACCUEIL (HERO)
@@ -702,9 +708,9 @@ footer img {
         height: auto;
         min-height: 65px;
         padding: 12px 5%;
-        justify-content: space-between;
+        justify-content: center;
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 50px;
     }
 
     .logo img {
@@ -724,10 +730,28 @@ footer img {
         display: none;
     }
 
-    .burger {
+    #hamburger-btn {
         display: block;
         font-size: 1.5rem;
     }
+
+    .menu {
+        display: none;
+        /* Affiche toujours le menu */
+    }
+
+    .menu.active {
+        display: block;
+    }
+
+    .menu a {
+        color: #15B7E2;
+    }
+
+    .menu ul {
+        list-style: none;
+    }
+
 
     /* ==============================================
        ACCUEIL
